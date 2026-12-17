@@ -21,5 +21,12 @@
     "api/contact.js": {
       "maxDuration": 30
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/1-1",
+      "destination": "https://www.canvi.co.jp/privacypolicy/",
+      "permanent": true
+    }
+  ]
 }

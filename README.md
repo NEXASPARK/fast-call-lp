@@ -8,10 +8,9 @@ STUDIO（fast-call.canvi.co.jp）から書き出したページを、Vercel で�
 |---|---|---|
 | `/` | `index.html` | トップ（LP本体） |
 | `/1` | `1/index.html` | お問い合わせフォーム |
-| `/1-1` | `1-1/index.html` | プライバシーポリシー |
 | `/1-2` | `1-2/index.html` | 利用規約 |
 
-※ `/1` `/1-1` `/1-2` は STUDIO 時代からの公開URLなので、フォルダ名は変えていません。
+※ `/1` `/1-2` は STUDIO 時代からの公開URLなので、フォルダ名は変えていません。旧プライバシーポリシー `/1-1` は2026-12（Pマーク対応）に廃止し、HPの個人情報保護方針（https://www.canvi.co.jp/privacypolicy/）へ308転送しています（vercel.json）。
 
 ```
 .
